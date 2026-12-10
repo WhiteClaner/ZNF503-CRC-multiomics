@@ -69,7 +69,6 @@ and keep their original terms (see each module's README).
 | SCENIC cisTarget rankings and motif table                    | <https://resources.aertslab.org/cistarget/>                  | `scRNA-seq` step 24 |
 | ChIP-Atlas peak calls, hg38, MACS2 score threshold 50 (q < 1e-5, all cell types) | <https://chip-atlas.dbcls.jp/>                               | `ChIP-seq`          |
 | HOCOMOCO v14 human core PWMs                                 | <https://hocomoco14.autosome.org/>                           | `ChIP-seq`          |
-| CIBERSORT (`CIBERSORT.R`, `LM22.txt`)                        | <https://cibersortx.stanford.edu/> (registration required)   | `RNA-seq` step 05   |
 | mRNA stemness model (`model.rda`)                            | Malta et al., *Cell* 2018, <https://doi.org/10.1016/j.cell.2018.03.034> | `RNA-seq` step 09   |
 
 Download sizes: about 2.4 GB for `RNA-seq`, about 3.7 GB for `scRNA-seq`
