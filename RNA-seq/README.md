@@ -187,7 +187,7 @@ a fresh download (they will move slightly with a new GDC release):
 
 | Step | Result |
 |------|--------|
-| 02 | 455 tumours; median 4.582098; 227 high / 228 low |
+| 02 | 429 tumours; median 4.582098; 214 high / 215 low |
 | 03 | 206 up / 230 down (`padj < 0.05`, abs(log2FC) > 1) |
 | 04 | immune score high 471.9 vs low 660.5, t test P = 0.0024 |
 | 05 | 455 samples x 22 cell types; CD8 T cells lower in high (P = 5.8e-04, BH 0.006) |
