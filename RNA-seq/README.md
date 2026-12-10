@@ -201,20 +201,6 @@ time: in the reference run they took about 45-60 min and 30 min respectively on
 a 14-core desktop; step 06 reads 457 MAF files and is the most memory hungry
 step.
 
-## Differences from the original scripts
-
-Statistical settings are unchanged; the packaging, paths and the grouping rule
-are not. `CHANGELOG.md` lists every edit file by file, including three places
-where the original scripts could not run as written:
-
-1. `肿瘤干性指数.R` used `group_list`, an object that was never created.
-2. `TMB分析R.R` reconstructed sample barcodes by cutting at the fourth dash and
-   dropping one character, so the merge with the group table returned nothing
-   and the Wilcoxon test had no data.
-3. `免疫浸润.R` placed its significance brackets 1350 score units above the data,
-   outside the plotted range; and its GCT parser did not carry the sample names
-   through, so the join with the group table could not match.
-
 ## Licence
 
 Code: MIT, see `LICENSE`. Third-party data and software keep their own terms
