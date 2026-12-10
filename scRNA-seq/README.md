@@ -277,30 +277,7 @@ missing (for example when running a single step), the script falls back to the
 corresponding object of the original analysis when it is present; a fresh run
 of 01-24 never needs that fallback.
 
-## 9. Verification performed for this release
-
-* All 28 R files parse (`parse()`, R 4.6.2) and every package loaded with
-  `library()` is used by the same script; no undefined variables remain apart
-  from data-frame columns used inside dplyr/ggplot verbs.
-* `00_download_data.R --no-h5 --no-scenic` downloads the two GEO metadata
-  tables, `check_install.R` and `17_enrichment_bubble_plots.R` run end to end,
-  including from an unrelated working directory and via `source()`.
-* The GEO cluster table was mapped to the study labels for all 257,251 tumour
-  cells of the discovery cohort: the eight lineages agree 100% with the
-  annotation used in the published analysis, and every B/plasma subcluster maps
-  to a single sub-population label.
-* The heavy steps (18, 19, 22, 24) were not re-run for the release; their code
-  is unchanged apart from the packaging fixes listed in `CHANGELOG.md`.
-
-## 10. Differences from the original working scripts
-
-The analysis itself was not changed; only the packaging. `CHANGELOG.md` lists
-every edit, including the places where the original code could not run as
-written (an undefined variable in the MMR barplot block, a data frame passed
-where inferCNV expects an annotation file, and a `rm()` of an object used
-later in the inferCNV script).
-
-## 11. Citation
+## 9. Citation
 
 If you use this code, please cite the paper and the tools listed above
 (Seurat, SingleR, inferCNV, CellChat, SCENIC, STARTRAC, scTenifoldKnk, GSVA),
