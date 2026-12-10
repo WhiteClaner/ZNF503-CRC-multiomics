@@ -179,27 +179,6 @@ Two switches keep the alternatives available:
 | 09 | `stemness_score.txt`, `stemness_by_group.csv`, `stemness_boxplot.pdf/png` |
 | 10 | `GSE17537_top250.txt`, `GSE17537_full.txt`, `GSE17537_symbol.txt`, diagnostic figures |
 
-## Reference run
-
-The pipeline was executed end to end on Windows, R 4.6.2 with Bioconductor 3.24,
-using the TCGA-COAD data described above. Key numbers, for a sanity check after
-a fresh download (they will move slightly with a new GDC release):
-
-| Step | Result |
-|------|--------|
-| 02 | 429 tumours; median 4.582098; 214 high / 215 low |
-| 03 | 206 up / 230 down (`padj < 0.05`, abs(log2FC) > 1) |
-| 04 | immune score high 471.9 vs low 660.5, t test P = 0.0024 |
-| 05 | 455 samples x 22 cell types; CD8 T cells lower in high (P = 5.8e-04, BH 0.006) |
-| 06 | TMB high 6.54 vs low 10.14 mutations/Mb, Wilcoxon P = 4.8e-07 (n = 451) |
-| 08 | 259 samples after outlier removal; 28 modules; black module = 577 genes |
-| 09 | stemness high 0.576 vs low 0.620, t test P = 0.0035 |
-| 10 | GSE17537: 20 810 genes after probe collapse; top probe 227195_at |
-
-Step 05 (CIBERSORT, 1000 permutations) and step 08 (WGCNA) dominate the run
-time: in the reference run they took about 45-60 min and 30 min respectively on
-a 14-core desktop; step 06 reads 457 MAF files and is the most memory hungry
-step.
 
 ## Licence
 
