@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 The ZNF503 study authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party components are not covered by this licence:
+
+* TCGA/GDC data, GEO data (GSE17537, GSE178341; Pelka et al., Cell 2021) and
+  the cisTarget/SCENIC databases retain their own terms. They are downloaded
+  at run time and are not redistributed here.
+* ChIP-Atlas peak calls are distributed under CC-BY 4.0 and remain subject to
+  that licence (Oki et al., EMBO Reports 2018; Zou et al., NAR 2022). They are
+  downloaded at run time by ChIP-seq/01_download_data.R and are not
+  redistributed here.
+* The HOCOMOCO v14 position weight matrices in ChIP-seq/data/motifs/ are
+  redistributed unchanged for reproducibility and remain subject to the
+  HOCOMOCO terms (Kulakovskiy et al., NAR 2024).
+* CIBERSORT (CIBERSORT.R, LM22.txt) and the mRNA stemness model (model.rda)
+  are not covered by this licence; obtain them from their original sources and
+  place them in RNA-seq/data/ as described in RNA-seq/README.md.
+* Bioconductor and CRAN packages, and the software used by the pipelines
+  (Seurat, SingleR, inferCNV, CellChat, SCENIC, STARTRAC, scTenifoldKnk,
+  GSVA, CellPhoneDB, DESeq2, limma, ESTIMATE, maftools, WGCNA, survminer and
+  others), retain their own licences.
